@@ -1,0 +1,5 @@
+strands-agents
+pypdf2
+pymupdf
+boto3
+inquirer
